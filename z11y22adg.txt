@@ -91,4 +91,3 @@
 ||mountaintoys.cn^$important
 ||szbdyd.com^$important
 ||*pcdn*.biliapi.net^$important
-||httpdns.bilivideo.com^$important
