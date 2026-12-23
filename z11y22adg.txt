@@ -84,3 +84,11 @@
 @@||knicks.jd.com^$important
 ||api2.immersivetranslate.com^$important
 
+#
+#2026/12/23 B站PCDN/劣质节点补充
+#
+||mcdn.bilivideo.com^$important
+||mountaintoys.cn^$important
+||szbdyd.com^$important
+||*pcdn*.biliapi.net^$important
+||httpdns.bilivideo.com^$important
